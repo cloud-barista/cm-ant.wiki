@@ -8,7 +8,7 @@
 3) 성능 평가 및 비용 검증 api request param/body, response body 에 대한 변경(보완)
 
 ---
-# v0.2.2 기준 API 제공 사항
+# Simple & Sample API Usage Guide
 ## Performance Evaluation
 ### 1) 모니터링 에이전트 설치 api (optional)
 - 성능 평가가 진행되는 과정에서 cpu, memory, network i/o, disk i/o 와 관련된 지표 수집을 위해선 monitoring agent 설치가 필요하다.
