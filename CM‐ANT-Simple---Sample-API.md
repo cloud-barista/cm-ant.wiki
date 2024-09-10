@@ -1,3 +1,14 @@
+# 현황 및 변경 예정 사항
+- 현재 api 에서는 load test, cost, price 등 성능 평가와 비용 추정과 관련된 기능의 api 가 적절하게 추상화 되어 있지 않습니다.
+- 이와 관련해서 적절한 인터페이스 변경 및 사용자 사용성을 개선을 위한 api 명세 변경 등의 변경 사항이 v0.3.0 에 적용될 수 있습니다.
+- 주요한 사항은 다음과 같습니다.
+
+1) 성능 평가 및 비용 검증에 대한 엔드포인트 보완
+2) 성능 평가 및 비용 검증 api 추가 및 변경(보완) - 현재 존재하는 api 에 대한 삭제는 없을 예정
+3) 성능 평가 및 비용 검증 api request param/body, response body 에 대한 변경(보완)
+
+---
+# v0.2.2 기준 API 제공 사항
 ## Performance Evaluation
 ### 1) 모니터링 에이전트 설치 api (optional)
 - 성능 평가가 진행되는 과정에서 cpu, memory, network i/o, disk i/o 와 관련된 지표 수집을 위해선 monitoring agent 설치가 필요하다.
@@ -75,6 +86,8 @@
 - Endpoint: **GET /api/v1/load/tests/result/metrics?loadTestKey=<loadTestKey>**
 - Query Param: loadTestKey
 
+
+---
 
 
 ## Price Estimation
