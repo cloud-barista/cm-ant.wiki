@@ -83,7 +83,7 @@
 
 ### 6) 성능 평가 metric 조회 (optional)
 - 성능 평가 시 agent 가 설치되어 있는 경우 성능 평가에 대한 지표를 조회한다.
-- Endpoint: **GET /api/v1/load/tests/result/metrics?loadTestKey=<loadTestKey>**
+- Endpoint: **GET /api/v1/load/tests/result/metrics?loadTestKey={loadTestKey}**
 - Query Param: loadTestKey
 
 
@@ -106,7 +106,7 @@
 
 ### 2) 가격 추정 데이터를 조회
 - 필터 조건에 맞는 한 달 사용 가격 데이터를 조회한다.
-- Endpoint: **GET /ant/api/v1/price/info?providerName=aws&regionName=region**
+- Endpoint: **GET /ant/api/v1/price/info?providerName={providerName}&regionName={regionName}**
 - Query Param: providerName, regionName, instanceType, vCpu, memory, osType
 
 
@@ -151,7 +151,7 @@
 
 ### 4) 운영 비용 추정 데이터를 조회
 - 필터 조건에 맞는 기간에 대한 운영 추정 비용을 조회한다.
-- Endpoint: **GET /ant/api/v1/cost/info?startDate=<startDate>&endDate=<endDate>&costAggregationType=<costAggregationType>&provider=<providername>**
+- Endpoint: **GET /ant/api/v1/cost/info?startDate={startDate}&endDate={endDate}&costAggregationType={costAggregationType}&provider={providername}**
 - Query Param: startDate(format 2024-09-10), endDate(format 2024-09-15), costAggregationType, providerName, migrationIds, resourceTypes, resourceIds, dateOrder, resourceTypeOrder
 
 
