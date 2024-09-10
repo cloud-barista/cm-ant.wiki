@@ -12,7 +12,7 @@
 ## Performance Evaluation
 ### 1) 모니터링 에이전트 설치 api (optional)
 - 성능 평가가 진행되는 과정에서 cpu, memory, network i/o, disk i/o 와 관련된 지표 수집을 위해선 monitoring agent 설치가 필요하다.
-- Endpoint: **POST /ant/api/v1/load/monitoring/agent/install **
+- Endpoint: **POST /ant/api/v1/load/monitoring/agent/install**
 - request body: 
 ```json
 {
