@@ -1,7 +1,7 @@
 ## Performance Evaluation
 ### 1) 모니터링 에이전트 설치 api (optional)
 - 성능 평가가 진행되는 과정에서 cpu, memory, network i/o, disk i/o 와 관련된 지표 수집을 위해선 monitoring agent 설치가 필요하다.
-- Endpoint: POST /ant/api/v1/load/monitoring/agent/install 
+- Endpoint: **POST /ant/api/v1/load/monitoring/agent/install **
 - request body: 
 ```json
 {
@@ -12,7 +12,7 @@
 
 ### 2) 성능 평가용 load generator 설치 (optional)
 - 성능 평가 실행을 위해 load generator 설치를 수동으로 진행할 수 있다.
-- Endpoint: POST /ant/api/v1/load/generators
+- Endpoint: **POST /ant/api/v1/load/generators**
 - request body:
 ```json
 {
@@ -24,7 +24,7 @@
 
 ### 3) 성능 평가 실행
 - 성능 평가 실행 (내부적으로 성능 평가용 부하 발생기 설치를 진행한다) 을 위해 사용자의 요청을 적절하게 추가해서 성능 평가를 실행할 수 있다.
-- Endpoint: POST /ant/api/v1/load/tests/run
+- Endpoint: **POST /ant/api/v1/load/tests/run**
 - RequestBody: 
 ```json
 {
@@ -55,7 +55,7 @@
 ```
 ### 4) 성능 평가 수동 멈춤
 - 사용자가 실행한 성능 평가를 종료한다.
-- Endpoint: POST /ant/api/v1/load/tests/run
+- Endpoint: **POST /ant/api/v1/load/tests/run**
 - RequestBody: 
 ```json
 {
@@ -66,13 +66,13 @@
 
 ### 5) 성능 평가 결과 확인
 - 성능 평가 결과 확인을 하는 api 를 호출해서 성능 평가의 결과가 어떻게 나왔는지 조회한다.
-- Endpoint: GET /ant/api/v1/load/tests/result?loadTestKey=<loadTestKey>&format=<format>
+- Endpoint: **GET /ant/api/v1/load/tests/result?loadTestKey=<loadTestKey>&format=<format>**
 - Query Param: loadTestKey, format(normal|aggregate)
 
 
 ### 6) 성능 평가 metric 조회 (optional)
 - 성능 평가 시 agent 가 설치되어 있는 경우 성능 평가에 대한 지표를 조회한다.
-- Endpoint: GET /api/v1/load/tests/result/metrics?loadTestKey=<loadTestKey>
+- Endpoint: **GET /api/v1/load/tests/result/metrics?loadTestKey=<loadTestKey>**
 - Query Param: loadTestKey
 
 
@@ -80,7 +80,7 @@
 ## Price Estimation
 ### 1) 가격 추정 데이터 업데이트
 - 특정한 인스턴스 타입에 대한 가격 데이터를 ant 로 불러와 저장한다.
-- Endpoint: POST /ant/api/v1/price/info
+- Endpoint: **POST /ant/api/v1/price/info**
 - request body: 
 ```json
 {
@@ -93,14 +93,14 @@
 
 ### 2) 가격 추정 데이터를 조회한다.
 - 필터 조건에 맞는 한 달 사용 가격 데이터를 조회한다.
-- Endpoint: GET /ant/api/v1/price/info?providerName=aws&regionName=region
+- Endpoint: **GET /ant/api/v1/price/info?providerName=aws&regionName=region**
 - Query Param: providerName, regionName, instanceType, vCpu, memory, osType
 
 
 ### 3) 운영 비용 추정 데이터 업데이트
 - 특정한 인스턴스 타입에 대한 가격 데이터를 ant 로 불러와 저장한다. 
 - 저장하는 데이터는 현재부터 최대 2주간의 비용 데이터이며, 호출 1건당 운영 비용 0.01$ 가 연결된 aws 계정에 청구된다.
-- Endpoint: POST /ant/api/v1/cost/info
+- Endpoint: **POST /ant/api/v1/cost/info**
 - request body: 
 ```json
 {
@@ -138,7 +138,7 @@
 
 ### 4) 운영 비용 추정 데이터를 조회한다.
 - 필터 조건에 맞는 기간에 대한 운영 추정 비용을 조회한다.
-- Endpoint: GET /ant/api/v1/cost/info?startDate=<startDate>&endDate=<endDate>&costAggregationType=<costAggregationType>&provider=<providername>
+- Endpoint: **GET /ant/api/v1/cost/info?startDate=<startDate>&endDate=<endDate>&costAggregationType=<costAggregationType>&provider=<providername>**
 - Query Param: startDate(format 2024-09-10), endDate(format 2024-09-15), costAggregationType, providerName, migrationIds, resourceTypes, resourceIds, dateOrder, resourceTypeOrder
 
 
