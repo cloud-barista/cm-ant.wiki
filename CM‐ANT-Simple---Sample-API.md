@@ -126,8 +126,8 @@
       ]
     }
   ],
-  "awsAdditionalInfo": {
-    "ownerId": "050864702683",
+  "awsAdditionalInfo": {  # eni 추가 시 자원 별 사용 가격 데이터 조회를 위한 id 조합을 위해 필요한 데이터
+    "ownerId": "xxxxxxxxxxxx",  # 12 자리 숫자
     "regions": [
       "ap-northeast-2"
     ]
