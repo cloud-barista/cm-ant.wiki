@@ -75,7 +75,7 @@
 ```
 
 ### 5) 성능 평가 결과 확인
-- 성능 평가 결과 확인을 하는 api 를 호출해서 성능 평가의 결과가 어떻게 나왔는지 조회한다.
+- 성능 평가 결과 확인을 하는 api 를 호출해서 성능 평가의 결과를 조회한다.
 - Endpoint: **GET /ant/api/v1/load/tests/result?loadTestKey={loadTestKey}&format={format}**
 - Query Param: loadTestKey, format(normal|aggregate)
 
