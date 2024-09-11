@@ -69,7 +69,7 @@
 - RequestBody: 
 ```json
 {
-  "loadTestKey": "string"
+  "loadTestKey": "string"  # 성능 평가 실행 시 정상 응답의 경우 loadTestKey 를 반환
 }
 
 ```
