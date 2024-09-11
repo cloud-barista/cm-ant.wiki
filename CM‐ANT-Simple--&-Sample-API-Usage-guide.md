@@ -65,7 +65,7 @@
 ```
 ### 4) 성능 평가 수동 멈춤
 - 사용자가 실행한 성능 평가를 종료한다.
-- Endpoint: **POST /ant/api/v1/load/tests/run**
+- Endpoint: **POST /ant/api/v1/load/tests/stop**
 - RequestBody: 
 ```json
 {
